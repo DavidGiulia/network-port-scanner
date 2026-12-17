@@ -28,7 +28,7 @@ A simple TCP port scanner built with Python. The application checks whether sele
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+  git clone https://github.com/DavidGiulia/network-port-scanner.git
    ```
 
 2. Navigate to the project folder:
